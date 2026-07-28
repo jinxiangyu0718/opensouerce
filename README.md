@@ -4,6 +4,14 @@ A small collection of self-contained command-line utilities written in modern
 C++ (C++17, no external dependencies). Each tool lives in a single `.cpp` file
 under [`src/`](src).
 
+- **Author / Maintainer:** LIN HAIYU &lt;kimjinxiangyu@gmail.com&gt;
+- **GitHub:** [jinxiangyu0718](https://github.com/jinxiangyu0718)
+- **Repository:** https://github.com/jinxiangyu0718/opensouerce
+
+This project is owned and maintained by **LIN HAIYU**
+(email: **kimjinxiangyu@gmail.com**), who is the sole author and copyright
+holder of all source code herein.
+
 | Tool | What it does |
 |------|--------------|
 | [`dedup_sort`](src/dedup_sort.cpp) | Remove duplicate lines and/or sort a text file |
@@ -125,6 +133,11 @@ regrep -rn "TODO" src/
 Patterns use ECMAScript regex syntax (`std::regex`). Exit status follows the
 `grep` convention: `0` if any line matched, `1` if none, `2` on error.
 
+## Author
+
+**LIN HAIYU** &lt;kimjinxiangyu@gmail.com&gt; — GitHub:
+[jinxiangyu0718](https://github.com/jinxiangyu0718)
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 LIN HAIYU &lt;kimjinxiangyu@gmail.com&gt;

@@ -1,5 +1,8 @@
 // regrep - A small regex-based grep clone built on std::regex (ECMAScript).
 //
+// Author: LIN HAIYU <kimjinxiangyu@gmail.com>
+// Part of: https://github.com/jinxiangyu0718/opensouerce
+//
 // Usage:
 //   regrep [options] PATTERN [file ...]
 //

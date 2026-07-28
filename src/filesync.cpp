@@ -1,5 +1,8 @@
 // filesync - A tiny rsync-like one-way directory synchronizer.
 //
+// Author: LIN HAIYU <kimjinxiangyu@gmail.com>
+// Part of: https://github.com/jinxiangyu0718/opensouerce
+//
 // Copies files from SOURCE into DEST, transferring only files that are new or
 // changed (compared by size and modification time). Optionally mirrors the
 // source by deleting files in DEST that no longer exist in SOURCE.

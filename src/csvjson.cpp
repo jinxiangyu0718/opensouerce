@@ -1,5 +1,8 @@
 // csvjson - Convert between CSV and JSON.
 //
+// Author: LIN HAIYU <kimjinxiangyu@gmail.com>
+// Part of: https://github.com/jinxiangyu0718/opensouerce
+//
 // CSV -> JSON: produces an array of objects keyed by the header row.
 // JSON -> CSV: expects an array of flat objects; the union of keys becomes the
 //              header row (order = first appearance).

@@ -1,5 +1,8 @@
 // dedup_sort - Remove duplicate lines and/or sort a text file.
 //
+// Author: LIN HAIYU <kimjinxiangyu@gmail.com>
+// Part of: https://github.com/jinxiangyu0718/opensouerce
+//
 // Usage:
 //   dedup_sort [options] [file]
 //
